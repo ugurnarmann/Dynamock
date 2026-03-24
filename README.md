@@ -127,20 +127,12 @@ dynamock/
 └── docs/           # Documentation
 ```
 
----
-
-## 🔐 Authentication (Optional)
-
-Supports integration with authentication providers like Keycloak.
-
----
-
 ## 🛠️ Tech Stack
 
 * Java (Quarkus)
+* React (UI)
 * REST APIs
 * Docker
-* (Optional) Keycloak for auth
 
 ---
 
