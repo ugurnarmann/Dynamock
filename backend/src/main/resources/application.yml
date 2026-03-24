@@ -1,0 +1,49 @@
+greeting:
+  message: "hello"
+
+quarkus:
+
+  http:
+    port: 1907
+    cors:
+      ~: true
+      origins: "*"
+      methods: GET,POST,PUT,DELETE,HEAD,PATCH
+      headers: origin,accept,authorization,content-type,x-requested-with
+      access-control-allow-credentials: true
+
+  datasource:
+    db-kind: mssql
+    username: sa
+    password: Password123_
+    devservices: false
+    jdbc:
+      url: jdbc:sqlserver://localhost:1433;databaseName=master;encrypt=false;trustServerCertificate=true
+
+  hibernate-orm:
+      database:
+        generation: none
+      log:
+        sql: true
+      validate-in-dev-mode: false
+
+
+
+  jackson:
+    fail-on-unknown-properties: false
+
+  swagger-ui:
+    path: /swagger
+    title: DynamicMockApi
+    theme: original
+
+  smallrye-openapi:
+    path: /swagger/doc
+    info-title: Dynamic Mock API
+    info-version: 1.0.0
+
+  quartz:
+    job-store-type: ram
+    scheduler:
+      instance-name: quarkus-scheduler
+      thread-count: 5
