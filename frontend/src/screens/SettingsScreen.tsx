@@ -10,7 +10,7 @@ interface Setting {
 }
 
 // API_URL'yi belirle
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:1907';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
 
 console.log('SettingsScreen - API_URL:', API_URL);
 

@@ -8,9 +8,7 @@ export default defineConfig(({ mode }) => {
   // Production için öncelikle ortam değişkenlerini kullan, yoksa varsayılan değerleri kullan
   const apiUrl = mode === 'production' 
     ? process.env.VITE_API_URL || 'https://api.dynamock.com'
-    : env.VITE_API_URL || 'http://localhost:1907';
-
-  console.log('Building with VITE_API_URL:', apiUrl);
+    : env.VITE_API_URL || 'http://localhost:8080';
 
   return {
     plugins: [react()],

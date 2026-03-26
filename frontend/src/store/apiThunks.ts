@@ -3,7 +3,7 @@ import { ApiSetting } from '../types';
 import axios from 'axios';
 
 // API_URL'yi belirle
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:1907';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080';
 
 console.log('apiThunks - API_URL:', API_URL);
 console.log('apiThunks - VITE_API_URL:', import.meta.env.VITE_API_URL);

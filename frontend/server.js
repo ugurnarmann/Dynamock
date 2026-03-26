@@ -8,7 +8,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
 // Çevre değişkenlerini kontrol et ve debug bilgisi yazdır
-const apiUrl = process.env.VITE_API_URL || 'http://localhost:1907';
+const apiUrl = process.env.VITE_API_URL || 'http://localhost:8080';
 const ssoUrl = process.env.VITE_SSO_URL || 'http://localhost:8080/realms/sso/protocol/openid-connect/auth';
 
 console.log('========== ENVIRONMENT VARIABLES ==========');

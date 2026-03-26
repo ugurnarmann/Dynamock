@@ -10,7 +10,7 @@ import Editor from "@monaco-editor/react";
 import axios from 'axios';
 import { useTheme } from '../context/ThemeContext';
 
-const API_URL = (import.meta as any).env?.VITE_API_URL || 'http://localhost:1907';
+const API_URL = (import.meta as any).env?.VITE_API_URL || 'http://localhost:8080';
 
 const MockListScreen = () => {
   const dispatch = useAppDispatch();
@@ -901,7 +901,7 @@ const MockListScreen = () => {
                 <label>Response</label>
                 <div className="monaco-editor-container">
                   <Editor
-                    height="400px"
+                    height="250px"
                     defaultLanguage="json"
                     value={newMockData.response}
                     onChange={(value) => setNewMockData({...newMockData, response: value || ''})}
